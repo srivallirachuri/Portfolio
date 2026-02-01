@@ -1,0 +1,8 @@
+
+{
+  "name": "Professional Full-Stack Developer Portfolio",
+  "description": "A comprehensive, job-ready developer portfolio featuring projects in React, Node.js, Java, and SQL, designed for impact and clarity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
