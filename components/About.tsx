@@ -21,7 +21,7 @@ const About: React.FC = () => {
           </h2>
           <div className="space-y-4 text-lg text-slate-600">
             <p>
-              Hi, I'm a motivated Junior Full-Stack Developer with a deep interest in building scalable, user-centric web applications. My journey into tech started during my university years where I fell in love with solving complex problems through code.
+              Hi, I'm <strong>Rachuri V D S Vivarjitha Devi</strong>, a motivated Junior Full-Stack Developer with a deep interest in building scalable, user-centric web applications. My journey into tech started during my university years where I fell in love with solving complex problems through code.
             </p>
             <p>
               I specialize in the <strong>MERN stack</strong> (MySQL, Express, React, Node) and have a strong foundation in <strong>Java</strong> backend basics. I believe in writing clean, modular code that is not only functional but also maintainable and efficient.

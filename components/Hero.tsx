@@ -10,7 +10,8 @@ const Hero: React.FC = () => {
             Available for Opportunities
           </h2>
           <h1 className="text-5xl md:text-7xl font-extrabold text-slate-900 tracking-tight mb-6">
-            Building Robust <span className="text-indigo-600">Full-Stack</span> Digital Solutions.
+            Hi, I'm <span className="text-indigo-600 block">Rachuri V D S Vivarjitha Devi</span>
+            Building Robust Digital Solutions.
           </h1>
           <p className="max-w-2xl mx-auto text-lg md:text-xl text-slate-600 mb-10 leading-relaxed">
             I'm a passionate Full-Stack Developer specializing in high-performance React frontends, scalable Node.js/Java backends, and efficient SQL data architecture.

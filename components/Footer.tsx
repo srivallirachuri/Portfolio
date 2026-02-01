@@ -19,7 +19,7 @@ const Footer: React.FC = () => {
             <a href="https://github.com/srivallirachuri" className="text-slate-400 hover:text-indigo-600 transition-colors">
               <i className="fab fa-github text-xl"></i>
             </a>
-            <a href="https://www.linkedin.com/in/srivalli-r-011b30365?utm_source=share_via&utm_content=profile&utm_medium=member_android" className="text-slate-400 hover:text-indigo-600 transition-colors">
+            <a href="https://www.linkedin.com/in/srivalli-r-011b30365?utm_source=share_via&utm_content=profile&utm_medium=member_android>" className="text-slate-400 hover:text-indigo-600 transition-colors">
               <i className="fab fa-linkedin text-xl"></i>
             </a>
             
@@ -30,7 +30,7 @@ const Footer: React.FC = () => {
         </div>
         
         <div className="mt-12 pt-8 border-t border-slate-100 text-center md:text-left md:flex md:justify-between items-center text-slate-400 text-xs">
-          <p>© {currentYear} Developer Portfolio. All rights reserved.</p>
+          <p>© {currentYear} Rachuri V D S Vivarjitha Devi. All rights reserved.</p>
           <div className="flex space-x-4 mt-4 md:mt-0 justify-center">
             <a href="#" className="hover:text-indigo-600">Privacy Policy</a>
             <a href="#" className="hover:text-indigo-600">Terms of Service</a>
